@@ -4,6 +4,18 @@ CoralWatch is an AI-powered ecosystem that turns your phone into a marine resear
 Here is a comprehensive `README.md` for the **CoralWatch** project, incorporating the vision from your presentation and the technical innovations (YOLO-Seg, WhatsApp bot, AR, etc.) we discussed.
 
 ---
+## 👨‍💻 My Contribution
+
+This project was originally inspired by / based on prior open-source coral vision frameworks and has been significantly extended and customized by me for research and development purposes.
+
+My key contributions include:
+
+- Fine-tuning and integrating YOLOv8 Segmentation models for coral bleaching analysis  
+- Building predictive bleaching workflows using SST and environmental data  
+- Designing backend/API integration for real-time inference  
+- Developing dashboard / visualization modules  
+- Integrating WhatsApp bot workflow for field data collection  
+- Improving deployment structure and project architecture  
 
 # 🪸 CoralShield: AI-Powered Reef Monitoring & Conservation
 
